@@ -8,7 +8,6 @@ const cliente = new Cliente();
 // Função principal que exibe o menu e processa as escolhas
 export function iniciarMenu() {
   let sair = false;
-
   // Inicializa pedidos rápidos pré-definidos
   Pedido.inicializarPedidosRapidos();
 
